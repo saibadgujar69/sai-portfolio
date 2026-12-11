@@ -74,7 +74,7 @@ export const PROFILE = {
   email: 'saibadgujar2004@gmail.com',
   phone: '+91 8275767880',
   phoneHref: 'tel:+918275767880',
-  linkedin: 'https://www.linkedin.com/in/Sai-Badgujar',
+  linkedin: 'https://www.linkedin.com/in/sai-badgujar-b77a852b7/',
   github: 'https://github.com/saibadgujar69',
   location: 'Maharashtra, India',
 };

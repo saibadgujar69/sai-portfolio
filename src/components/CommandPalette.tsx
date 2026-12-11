@@ -133,7 +133,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
         id: 'open-linkedin',
         group: 'Social',
         label: 'Open LinkedIn Profile',
-        hint: 'Sai-Badgujar',
+        hint: 'sai-badgujar-b77a852b7',
         icon: <Linkedin className="h-4 w-4 text-cyan-500" />,
         action: () => {
           window.open(PROFILE.linkedin, '_blank', 'noopener,noreferrer');

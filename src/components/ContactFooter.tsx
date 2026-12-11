@@ -163,7 +163,7 @@ export function ContactFooter() {
                           LinkedIn
                         </div>
                         <div className="truncate text-sm font-semibold text-slate-900 dark:text-white">
-                          in/Sai-Badgujar
+                          in/sai-badgujar-b77a852b7
                         </div>
                       </div>
                     </div>
