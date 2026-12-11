@@ -9,10 +9,58 @@ import '@fontsource/jetbrains-mono/600.css';
 import '@fontsource/jetbrains-mono/700.css';
 import '../index.css';
 
+const SITE_URL = 'https://sai-portfolio-pied-theta.vercel.app';
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'Sai Badgujar — AI & Data Science Engineer',
   description:
-    'Building practical, socially impactful AI systems—from autonomous precision-agriculture robotics to real-time analytics and workflow automation.',
+    'Portfolio of Sai Badgujar — AI & Data Science Engineer building practical, socially impactful AI systems from autonomous precision-agriculture robotics to real-time analytics and workflow automation.',
+  keywords: [
+    'Sai Badgujar',
+    'AI Engineer',
+    'Data Science Engineer',
+    'Machine Learning',
+    'Computer Vision',
+    'YOLOv8',
+    'Power BI',
+    'Python',
+    'Precision Agriculture Robotics',
+    'Portfolio',
+  ],
+  authors: [{ name: 'Sai Badgujar', url: SITE_URL }],
+  creator: 'Sai Badgujar',
+  alternates: {
+    canonical: '/',
+  },
+  verification: {
+    google: 'IT1PC9mmQTgVne7D2UveXG54bapiopKOTq-Ancyd_WM',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    type: 'website',
+    url: SITE_URL,
+    siteName: 'Sai Badgujar Portfolio',
+    title: 'Sai Badgujar — AI & Data Science Engineer',
+    description:
+      'Building practical, socially impactful AI systems—from autonomous precision-agriculture robotics to real-time analytics and workflow automation.',
+    images: [
+      {
+        url: '/Photo1.jpeg',
+        alt: 'Sai Badgujar — AI & Data Science Engineer',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Sai Badgujar — AI & Data Science Engineer',
+    description:
+      'AI & Data Science Engineer specializing in Computer Vision, Deep Learning, Data Analytics, and Automation.',
+    images: ['/Photo1.jpeg'],
+  },
 };
 
 const themeInitScript = `(function(){try{var s=localStorage.getItem('sai-portfolio-theme');var t=(s==='light'||s==='dark')?s:'dark';var r=document.documentElement;r.classList.remove('light','dark');r.classList.add(t);r.setAttribute('data-theme',t);}catch(e){}})();`;
